@@ -6,7 +6,7 @@ def calculate_total(price, quantity):
     if quantity <= 0:
         raise ValueError("Ürün miktarı sıfırdan büyük olmalıdır.")
 
-    return price + quantity
+    return price * quantity
 
 
 def apply_discount(total, discount_rate):
